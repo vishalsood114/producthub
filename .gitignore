@@ -1,0 +1,40 @@
+# Credentials — NEVER commit
+.env
+creds/*.json
+creds/*.key
+
+# Generated configs
+CLAUDE.md
+.claude/
+
+# Reports output
+reports/*.md
+reports/*.html
+reports/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

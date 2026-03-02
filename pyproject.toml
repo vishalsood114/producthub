@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "producthub"
+version = "0.1.0"
+description = "Connect your product stack to Claude Code in minutes, not hours."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Vishal"},
+]
+keywords = ["mcp", "claude", "product-management", "jira", "intercom", "analytics"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "InquirerPy>=0.3.4",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.25.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+producthub = "producthub.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/vishaal/producthub"
+Repository = "https://github.com/vishaal/producthub"
+
+[tool.setuptools.packages.find]
+include = ["producthub*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
